@@ -14,13 +14,13 @@ Implement, simulate, synthesize, and verify a three-slice W1 weight-stationary s
 - Stationary weights
 - Bidirectional input and partial-output streaming
 
-## Lab Progress
+## Lab Overview
 
-- [ ] Part A: Unit Array Slice Module
-- [ ] Part B: Top-Level Systolic Array
-- [ ] Part C: Functional Verification
-- [ ] Part D: Python Reference Model
-- [ ] Quartus Synthesis and Timing Analysis
+- Part A: Unit Array Slice Module
+- Part B: Top-Level Systolic Array
+- Part C: Functional Verification
+- Part D: Python Reference Model
+- Quartus Synthesis and Timing Analysis
 
 ## Part A: Processing Element
 
