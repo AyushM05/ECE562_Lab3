@@ -71,9 +71,13 @@ A cycle-accurate Python reference model was developed to reproduce the behavior 
 
 The python model has seperate variables for each X and Y pipeline register. And during each simulated clock cycle, all next-state values are caluclated using the previous register values before updating the registers simulataneously. This then reproduces the behavior of nonblocking assignments in SystemVerilog and prevents unintended propagation through multiple processing elements within the same clock cycle.
 
-## Synthesis and Timing Analysis
+The ModelSim simulation results were compared against the cycle-accurate Python reference model.
+All 57 simulation cycles matched the Python reference model, including the interal X and Y pipeline register values and final output results.
 
-To be completed.
+## ModelSim Functional Verification
+
+All three required test scenarios and the additional signed
+overflow test were successfully simulated in ModelSim. And all 57 cycle checks passed. The waveform includes all three required verification modes.
 
 ## Conclusion
 
