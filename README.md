@@ -81,4 +81,4 @@ overflow test were successfully simulated in ModelSim. And all 57 cycle checks p
 
 ## Conclusion
 
-To be completed.
+All three required functional verificaiton scenarios were successfully evaluated. The cycle-accurate python reference model successfully matched all 57 RTL simulation cycle, including internal pipeline register values and final outputs. Timing analysis produced positive worst-case setup and hold slack of 0.502 ns and 0.044 ns, which satisfied the 100 MHz clock target on the constrained internal paths. Overall, the results demonstrate the functional correctness and hardware feasibility of the implemented W1 systolic array architecture for the tested scenarios.
