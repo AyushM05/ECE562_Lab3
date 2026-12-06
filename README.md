@@ -65,7 +65,11 @@ Self checking SystemVerilog testbench developed to verify the functionality, sig
 
 ## Part D: Python Reference Model
 
-To be completed.
+A cycle-accurate Python reference model was developed to reproduce the behavior of the three-slice W1 systolic array.
+
+--> The source code is available in reference_model.py
+
+
 
 ## Synthesis and Timing Analysis
 
