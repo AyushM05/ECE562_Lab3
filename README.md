@@ -69,7 +69,7 @@ A cycle-accurate Python reference model was developed to reproduce the behavior 
 
 --> The source code is available in reference_model.py
 
-
+The python model has seperate variables for each X and Y pipeline register. And during each simulated clock cycle, all next-state values are caluclated using the previous register values before updating the registers simulataneously. This then reproduces the behavior of nonblocking assignments in SystemVerilog and prevents unintended propagation through multiple processing elements within the same clock cycle.
 
 ## Synthesis and Timing Analysis
 
