@@ -42,17 +42,26 @@ The top-level module implements a three-slice W1 weight-stationary systolic arra
 --> Both SystemVerilog modules compiled successfully in ModelSim with zero errors.
 ## Part C: Verification Results
 
+Self checking SystemVerilog testbench developed to verify the functionality, signed arithmetic, and pipeline latency of the three-slice systolic array.
+
+--> testbench in tb_systolic_array.sv
+--> automated ModelSim simulation script in run.do
+
 ### Mode 1: Zero Previous Output
 
-To be completed.
+--> Vector A: (4 × 2) + (-2 × -1) + (5 × 3) = 25
+--> Vector B: (-3 × 2) + (6 × -1) + (-1 × 3) = -15
 
 ### Mode 2: Previous Output Feedback
 
-To be completed.
+--> Vector A: 25 + 25 = 50
+--> Vector B: -15 + (-15) = -30
 
 ### Mode 3: Interleaved Input Streams
 
-To be completed.
+--> Input sequence: 4,-3, -2, 6, 5, -1
+--> 25 at cycle 6
+--> -15 at cycle 7
 
 ## Part D: Python Reference Model
 
