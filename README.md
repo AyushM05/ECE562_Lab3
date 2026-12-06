@@ -24,12 +24,22 @@ Implement, simulate, synthesize, and verify a three-slice W1 weight-stationary s
 
 ## Part A: Processing Element
 
-To be completed.
+The processing element was designed in SystemVerilog to perform a signed multiply-accumulate (MAC) operation. The module uses a parameterized data width of 8 bits by default.
+
+--> The source code is in systolic_slice.sv
+
+--- Clocking and Synchronization ---
+
+The X and Y pipeline registers are triggered on the rising edge of the clock. So, nonblocking assignments ensure that the registers use their previous values when computing their final states, which allows synchronized data propagation between processing elements.
+
+--> When rst_n is low, then both pipelines registers are reset to zero.
 
 ## Part B: Top-Level Architecture
 
-To be completed.
+The top-level module implements a three-slice W1 weight-stationary systolic array by instantiating three processing elements developed in Part A.
 
+--> The source code is available in systolic_array_top.sv
+--> Both SystemVerilog modules compiled successfully in ModelSim with zero errors.
 ## Part C: Verification Results
 
 ### Mode 1: Zero Previous Output
